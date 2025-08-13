@@ -15,7 +15,7 @@
 <i>Создано с ❤️ командой <a href='https://beands-media.ru/' target="_blank">BeandsLab</a></i>
 <br><br>
 
-<a href='https://github.com/yourusername/awesome-ui/' target="_blank">
+<a href='https://github.com/beands/awesome-ui/' target="_blank">
 <img src='https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg' alt='Awesome'>
 </a>
 </p>
@@ -424,8 +424,8 @@ AwesomeUI - это коллекция современных, доступных
 
 Thanks goes to all these wonderful people:
 
-<a href="https://github.com/yourusername/awesome-ui/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=yourusername/awesome-ui" />
+<a href="https://github.com/beands/awesome-ui/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=beands/awesome-ui" />
 </a>
 
 ---
@@ -433,8 +433,8 @@ Thanks goes to all these wonderful people:
 ## 📞 Контакты
 
 - **Веб-сайт**: [beands-media.ru](https://beands-media.ru/)
-- **Email**: info@beands-media.ru
-- **GitHub**: [@yourusername](https://github.com/yourusername)
+- **Email**: kruykoff@gmail.com
+- **GitHub**: [@beands](https://github.com/beands)
 
 ## 🙏 Благодарности
 

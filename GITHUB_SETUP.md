@@ -32,8 +32,8 @@ git commit -m "🎨 Initial commit: AwesomeUI - Библиотека совре�
 🌐 https://beands-media.ru/
 📚 Современная библиотека UI компонентов"
 
-# Добавить удаленный репозиторий (замените YOUR_USERNAME на ваше имя пользователя)
-git remote add origin https://github.com/YOUR_USERNAME/awesome-ui.git
+# Добавить удаленный репозиторий
+git remote add origin https://github.com/beands/awesome-ui.git
 
 # Переименовать основную ветку в main
 git branch -M main
@@ -102,10 +102,10 @@ git push -u origin main
 Убедитесь, что в README.md указаны правильные ссылки:
 
 ```markdown
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/awesome-ui.svg?style=social&label=Star)](https://github.com/YOUR_USERNAME/awesome-ui)
-[![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/awesome-ui.svg?style=social&label=Fork)](https://github.com/YOUR_USERNAME/awesome-ui)
-[![GitHub issues](https://img.shields.io/github/issues/YOUR_USERNAME/awesome-ui.svg)](https://github.com/YOUR_USERNAME/awesome-ui/issues)
-[![GitHub license](https://img.shields.io/github/license/YOUR_USERNAME/awesome-ui.svg)](https://github.com/YOUR_USERNAME/awesome-ui/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/beands/awesome-ui.svg?style=social&label=Star)](https://github.com/beands/awesome-ui)
+[![GitHub forks](https://img.shields.io/github/forks/beands/awesome-ui.svg?style=social&label=Fork)](https://github.com/beands/awesome-ui)
+[![GitHub issues](https://img.shields.io/github/issues/beands/awesome-ui.svg)](https://github.com/beands/awesome-ui/issues)
+[![GitHub license](https://img.shields.io/github/license/beands/awesome-ui.svg)](https://github.com/beands/awesome-ui/blob/main/LICENSE)
 ```
 
 ### 5. Настройка описания репозитория

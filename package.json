@@ -39,11 +39,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/awesome-ui.git"
+    "url": "https://github.com/beands/awesome-ui.git"
   },
-  "homepage": "https://github.com/yourusername/awesome-ui#readme",
+  "homepage": "https://github.com/beands/awesome-ui#readme",
   "bugs": {
-    "url": "https://github.com/yourusername/awesome-ui/issues"
+    "url": "https://github.com/beands/awesome-ui/issues"
   },
   "dependencies": {
     "react": "^18.2.0",

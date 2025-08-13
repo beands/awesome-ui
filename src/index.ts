@@ -24,13 +24,13 @@ export const VERSION = '1.0.0'
 export const CREATOR = {
   name: 'BeandsLab',
   url: 'https://beands-media.ru/',
-  github: 'https://github.com/yourusername/awesome-ui'
+  github: 'https://github.com/beands/awesome-ui'
 }
 
 console.log(`
 🎨 AwesomeUI v${VERSION}
 ✨ Создано с ❤️ командой BeandsLab
 🌐 https://beands-media.ru/
-📚 https://github.com/yourusername/awesome-ui
+📚 https://github.com/beands/awesome-ui
 `)
 
